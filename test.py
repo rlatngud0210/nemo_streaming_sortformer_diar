@@ -14,7 +14,7 @@ def test_diarization_with_file(audio_path: str):
     Args:
         audio_path: WAV 오디오 파일 경로 (16kHz 권장)
     """
-    print("모델 로드 중...")
+    print("모델 로드 중...") 
     
     # HuggingFace에서 모델 로드
     diar_model = SortformerEncLabelModel.from_pretrained("nvidia/diar_streaming_sortformer_4spk-v2")
