@@ -22,7 +22,7 @@ def test_diarization_with_file(audio_path: str):
     
     # 스트리밍 설정 (80ms 프레임 단위)
     # - chunk_len: 처리 청크의 프레임 수
-    # - chunk_right_context: 청크 뒤에 붙는 미래 프레임 수
+    # - chunk_right_context: 청크 뒤에 붙는 미래 프레임 수 
     # - fifo_len: 청크 앞에 붙는 이전 프레임 수
     # - spkcache_update_period: 화자 캐시 업데이트 주기
     diar_model.sortformer_modules.chunk_len = 340
